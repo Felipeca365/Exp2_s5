@@ -91,11 +91,7 @@ SELECT *
 FROM resumen_puntos_tarjeta_catb
 ORDER BY mes_anno;
 
--- (Opcional) Validar que no existan meses duplicados
-SELECT mes_anno, COUNT(*) AS cant
-FROM resumen_puntos_tarjeta_catb
-GROUP BY mes_anno
-HAVING COUNT(*) > 1;
+
 
 
 
